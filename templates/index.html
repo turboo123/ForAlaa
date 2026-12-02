@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Alaa | A Special Gift</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <main class="hero">
+
+        <div class="top-label">
+            ✦ A LITTLE SOMETHING FOR YOU ✦
+        </div>
+
+        <div class="flower">✿</div>
+
+        <h1>For <span>Alaa</span></h1>
+
+        <p class="subtitle">
+            في أشخاص وجودهم لحاله بخلّي الأيام أحلى...
+        </p>
+
+        <div class="gold-line"></div>
+
+        <p class="description">
+            واليوم حبيت أخصص إلك لحظة صغيرة،
+            وأحكيلك شغلة يمكن ما حكيتها كفاية.
+        </p>
+
+        <button class="start-btn" onclick="showGift()">
+            عندي إشي إلك
+            <span>✦</span>
+        </button>
+
+        <section class="gift-section" id="gift">
+
+            <p class="gift-hint">
+                اضغطي على الظرف لحتى تفتحي رسالتك
+            </p>
+
+            <div class="envelope" id="envelope" onclick="openLetter()">
+                <div class="envelope-back"></div>
+                <div class="letter">
+                    <span>For Alaa</span>
+                    <span class="letter-heart">✿</span>
+                </div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="envelope-seal">✦</div>
+            </div>
+
+            <div class="message" id="message">
+
+                <div class="message-header">A MESSAGE FOR YOU</div>
+
+                <h2>إلى آلاء...</h2>
+
+                <div class="message-divider">✦</div>
+
+                <p>
+                    يمكن مش دايمًا بعرف أعبّر عن الأشياء
+                    اللي بقدّرها، بس حبيت أحكيلك شغلة.
+                </p>
+
+                <p>
+                    شكرًا لأنك بتساعديني، وبتكوني موجودة
+                    وقت الدراسة، وبتسهّلي أشياء كثير
+                    يمكن إنتِ ما بتنتبهي قديش إلها أثر.
+                </p>
+
+                <p>
+                    بحب فيكِ روحك المرحة، وذكاءك،
+                    ولطفك اللي بخلي التعامل معك مريح وحلو.
+                    إنتِ من ألطف الأشخاص اللي ممكن الواحد
+                    يتعرف عليهم.
+                </p>
+
+                <p>
+                    يمكن التوجيهي ضغط وتعب وامتحانات،
+                    بس وجود أشخاص مثلك بخلي الرحلة
+                    أخف وأجمل.
+                </p>
+
+                <p class="special">
+                    بتمنى تضل ضحكتك موجودة،
+                    وتحققي كل إشي بتحلمي فيه،
+                    وتعرفي دايمًا قديش إنتِ شخص مميز.
+                </p>
+
+                <p class="ending">
+                    شكرًا لأنك آلاء، وبس. ♡
+                </p>
+
+                <div class="signature">
+                    With appreciation ✨
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            MADE WITH A LITTLE BIT OF GOLD & A LOT OF APPRECIATION
+        </footer>
+
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
